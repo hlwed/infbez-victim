@@ -1,0 +1,10 @@
+name: Dependency pinning check
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  use-action:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run reviewed pinned action
+        uses: hlwed/infbez-action@c0b5a62bac12c4ee6a7f335e73d6c76ff6d91f1e
